@@ -2,7 +2,7 @@
 
 Aplicación móvil para el equipo interno de Promto (Verificadores, Soporte, Gestores y Administradores).
 
-## 🚀 Tecnologías
+Tecnologías
 
 - React Native (Expo + TypeScript)
 - Backend: .NET 8 + PostgreSQL
@@ -11,7 +11,7 @@ Aplicación móvil para el equipo interno de Promto (Verificadores, Soporte, Ges
 - Imágenes: Cloudflare R2
 - Autenticación: JWT
 
-## 📦 Instalación
+Instalación
 
 1. Clonar el repositorio.
 2. Instalar dependencias:
